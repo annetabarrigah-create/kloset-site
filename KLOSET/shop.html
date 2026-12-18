@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | KLOSET</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">KLOSET.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="#order">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SHOP INTRODUCTION -->
+        <section class="shop-hero">
+
+            <p class="tagline">WELCOME TO YOUR FASHION DESTINATION</p>
+
+            <h1>FIND YOUR STYLE.</h1>
+
+            <p>
+                From everyday essentials to luxury-inspired outfits,
+                discover fashion that fits your style and your budget.
+            </p>
+
+        </section>
+
+        <!-- SEARCH BAR -->
+        <section class="shop-section">
+
+            <div class="shop-search">
+
+                <label for="product-search">Search for clothing:</label>
+
+                <input
+                    type="search"
+                    id="product-search"
+                    placeholder="Search shirts, dresses, jeans..."
+                >
+
+            </div>
+
+            <!-- PRODUCT FILTERS -->
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="men">
+                    Men's Wear
+                </button>
+
+                <button class="filter-btn" data-filter="women">
+                    Women's Wear
+                </button>
+
+                <button class="filter-btn" data-filter="streetwear">
+                    Streetwear
+                </button>
+
+                <button class="filter-btn" data-filter="sportswear">
+                    Sportswear
+                </button>
+
+                <button class="filter-btn" data-filter="accessories">
+                    Accessories
+                </button>
+
+            </div>
+
+            <!-- PRODUCT COLLECTION -->
+            <div class="product-grid">
+
+                <article class="product-card" data-category="men">
+
+                    <img src="images/product1.jpg"
+                         alt="Men's casual black T-shirt">
+
+                    <div class="product-info">
+                        <h3>Classic Black T-Shirt</h3>
+                        <p>GH₵ 65.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="women">
+
+                    <img src="images/product2.jpg"
+                         alt="Elegant women's casual dress">
+
+                    <div class="product-info">
+                        <h3>Elegant Casual Dress</h3>
+                        <p>GH₵ 120.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="streetwear">
+
+                    <img src="images/product3.jpg"
+                         alt="Oversized streetwear hoodie">
+
+                    <div class="product-info">
+                        <h3>Oversized Hoodie</h3>
+                        <p>GH₵ 150.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="sportswear">
+
+                    <img src="images/product4.jpg"
+                         alt="Sportswear jogging trousers">
+
+                    <div class="product-info">
+                        <h3>Sports Joggers</h3>
+                        <p>GH₵ 95.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="women">
+
+                    <img src="images/product5.jpg"
+                         alt="Women's fashionable top">
+
+                    <div class="product-info">
+                        <h3>Everyday Fashion Top</h3>
+                        <p>GH₵ 75.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="men">
+
+                    <img src="images/product6.jpg"
+                         alt="Men's smart casual shirt">
+
+                    <div class="product-info">
+                        <h3>Smart Casual Shirt</h3>
+                        <p>GH₵ 110.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="accessories">
+
+                    <img src="images/product7.jpg"
+                         alt="Fashion handbag accessory">
+
+                    <div class="product-info">
+                        <h3>Classic Fashion Bag</h3>
+                        <p>GH₵ 130.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+                <article class="product-card" data-category="streetwear">
+
+                    <img src="images/product8.jpg"
+                         alt="Trendy casual streetwear outfit">
+
+                    <div class="product-info">
+                        <h3>Streetwear Set</h3>
+                        <p>GH₵ 180.00</p>
+                        <a href="#order" class="btn">ORDER NOW</a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ORDER FORM -->
+        <section class="order-section" id="order">
+
+            <h2>PLACE YOUR ORDER</h2>
+
+            <p>Interested in something? Send us your order details.</p>
+
+            <form id="order-form">
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="customerName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="customer-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="product-choice">Select Product</label>
+
+                    <select id="product-choice" name="product" required>
+
+                        <option value="">Choose a product</option>
+                        <option>Classic Black T-Shirt</option>
+                        <option>Elegant Casual Dress</option>
+                        <option>Oversized Hoodie</option>
+                        <option>Sports Joggers</option>
+                        <option>Everyday Fashion Top</option>
+                        <option>Smart Casual Shirt</option>
+                        <option>Classic Fashion Bag</option>
+                        <option>Streetwear Set</option>
+
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="order-message">Additional Information</label>
+
+                    <textarea
+                        id="order-message"
+                        name="message"
+                        rows="4"
+                        placeholder="Specify your size, colour or other preferences..."
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    SUBMIT ORDER REQUEST
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>KLOSET.</h2>
+
+        <p>Affordable fashion. Unlimited expression.</p>
+
+        <p>Made for the KNUST community.</p>
+
+        <p>&copy; 2026 KLOSET. All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
